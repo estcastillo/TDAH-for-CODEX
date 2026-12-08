@@ -29,8 +29,8 @@ Para disponer de la skill en tus proyectos locales de Codex, coloca la carpeta e
 
 ### Instalar desde Nuevo complemento
 
-1. Descarga el [ZIP del complemento](https://github.com/estcastillo/TDAH-for-CODEX/raw/refs/heads/main/modo-tdah-complemento-v2.zip).
-2. En **Nuevo complemento → Elegir archivo**, selecciona `modo-tdah-complemento-v2.zip` sin extraerlo.
+1. Descarga el [ZIP del complemento v2.0.1](https://github.com/estcastillo/TDAH-for-CODEX/raw/refs/heads/main/modo-tdah-complemento-v2.0.1.zip).
+2. En **Nuevo complemento → Elegir archivo**, selecciona `modo-tdah-complemento-v2.0.1.zip` sin extraerlo.
 3. Pulsa **Agregar complemento**. El ZIP incluye el manifiesto `.codex-plugin/plugin.json` y la skill en `skills/modo-tdah/`. [Formato de complementos de OpenAI](https://developers.openai.com/plugins/build/plugins)
 
 ### Con la opción de subir skills
