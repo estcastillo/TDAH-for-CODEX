@@ -17,7 +17,9 @@ Por ejemplo, tras revisar una exportación y una carga, una respuesta podría em
 
 ## Usarlo en Codex
 
-1. Descarga y extrae el [ZIP de Modo TDAH v2](https://github.com/estcastillo/TDAH-for-CODEX/raw/refs/heads/main/modo-tdah-openai-v2.zip).
+Si tu aplicación muestra el cuadro **Nuevo complemento**, sigue los pasos de [instalación desde ese cuadro](#instalar-desde-nuevo-complemento). Para usar la skill en un proyecto de Codex, sigue estos pasos.
+
+1. Descarga y extrae el [ZIP de la skill independiente](https://github.com/estcastillo/TDAH-for-CODEX/raw/refs/heads/main/modo-tdah-openai-v2.zip).
 2. Copia la carpeta `modo-tdah` a `.agents/skills/` dentro del proyecto donde quieras usarla. La ruta final debe ser `.agents/skills/modo-tdah/SKILL.md`. También puedes copiar la [carpeta de la skill](.agents/skills/modo-tdah) directamente desde este repositorio.
 3. En un chat de ese proyecto, escribe `$modo-tdah` junto a tu solicitud. Por ejemplo, «Usa $modo-tdah y dame los pasos para preparar esta entrega».
 
@@ -25,11 +27,15 @@ Para disponer de la skill en tus proyectos locales de Codex, coloca la carpeta e
 
 ## Usarlo en ChatGPT
 
+### Instalar desde Nuevo complemento
+
+1. Descarga el [ZIP del complemento](https://github.com/estcastillo/TDAH-for-CODEX/raw/refs/heads/main/modo-tdah-complemento-v2.zip).
+2. En **Nuevo complemento → Elegir archivo**, selecciona `modo-tdah-complemento-v2.zip` sin extraerlo.
+3. Pulsa **Agregar complemento**. El ZIP incluye el manifiesto `.codex-plugin/plugin.json` y la skill en `skills/modo-tdah/`. [Formato de complementos de OpenAI](https://developers.openai.com/plugins/build/plugins)
+
 ### Con la opción de subir skills
 
-1. Descarga el mismo ZIP.
-2. Abre **Plugins → Skills → Añadir → Subir desde tu equipo** y selecciona el ZIP. Si el espacio lo permite, ChatGPT lo revisa antes de ponerlo a disposición.
-3. Escribe `@` y selecciona `modo-tdah` en el chat. [Guía oficial de Skills en ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+Si el botón está dentro de la pestaña **Skills** y dice **Subir una skill**, usa el [ZIP de la skill independiente](https://github.com/estcastillo/TDAH-for-CODEX/raw/refs/heads/main/modo-tdah-openai-v2.zip). Cuando esté disponible en el chat, escribe `@` y selecciona `modo-tdah`. [Guía oficial de Skills en ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
 ### Con un prompt
 
